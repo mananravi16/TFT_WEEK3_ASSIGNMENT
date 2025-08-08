@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Zango</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="head">
+        <img src="logo.jpg" style="width:50px; height: 40px; float:inline-start;">
+        <h1>Zango Food Delivery</h1>
+    </div>
+    <div class="navbar">
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Signup</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+            </ul>
+        </nav>
+    </div>
+    <section class="main">
+    <div class="headline">
+        <h2>
+            Delicious Meals Delivered to Your Doorstep!
+        </h2>
+    </div>
+
+    <div class="content">
+        <marquee><h4>
+            Fresh, fast, and just the way you like it — explore restaurants near you and order in seconds.
+        </h4></marquee>
+    </div>
+    <div class="main-content">
+    <div class="sform">
+        <aside style="float: right;">
+        <fieldset>
+            <legend for="sform" style="background-color: aliceblue;">Signup form</legend>
+                <form class="signupform" id="sform" action="home.html" validate>
+                    <legend for="full_name">Full Name</legend>
+                    <input id="full_name"  name="full_name" type="text" placeholder="John Martin">
+                    <legend for="mobile">Mobile No.</legend>
+                    <input id="mobile"  name="mobile" type="tel" pattern="+/?{1}[0-9]{1-4}[0-9]{6-12}" placeholder="+919876543210">
+                    <legend for="email_id">Email</legend>
+                    <input id="email_id"  name="email_id" type="email" placeholder="abc@gmail.com">
+                    <legend for="password">Password</legend>
+                    <input id="password" name="password" type="password" title="Minimum 8 characters">
+                    <legend for="gender">Gender</legend>
+                    <input id="gender"  name="gender" type="radio" value="Male">Male
+                    <input id="gender"  name="gender" type="radio" value="Female">Female
+                    <input id="gender"  name="gender" type="radio" value="Others">Others 
+                    <legend for="food">Food Preferences</legend>
+                    <input id="food"  name="chinese" type="checkbox" value="Chinese">Chinese
+                    <input id="food"  name="mexican" type="checkbox" value="Mexican">Mexican
+                    <input id="food"  name="italian" type="checkbox" value="Italian">Italian
+                    <input id="food"  name="northindian" type="checkbox" value="North Indian">North Indian
+                    <legend for="city">Select City</legend>
+                    <select id="city">
+                        <option value="">None</option>
+                        <option value="Kanpur">Kanpur</option>
+                        <option value="Gurgaon">Gurgaon</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Kolkata">Kolkata</option>
+
+                    </select>
+                            
+                    <br><br><input type="submit" value="Sign Up" id="s_submit">
+                    
+                </form>
+        </fieldset></aside>
+    </div>
+    <div class="about">
+        <p>
+            Welcome to <strong>Food Delivery</strong>, your go-to food delivery platform. Whether you're craving crispy fries, spicy noodles, or a healthy salad, we've got you covered. We partner with the best local restaurants to bring you amazing meals — fast, fresh, and hassle-free.
+        </p>
+
+    </div>
+    </div>
+
+    <div class="carouselhead">
+        <h3>Inspiration for your first order-</h3>
+        </div>
+    <div class="firstorder">        
+        <div class="carouseldishes">
+            <a href="https://www.zomato.com/kanpur/delivery/dish-pizza"><img src="pizza.jpg" alt="pizza photo"></a>
+            <a href="https://www.zomato.com/kanpur/delivery/dish-burger"><img src="burger.jpg" alt="burger photo"></a>
+            <a href="https://www.zomato.com/kanpur/delivery/dish-cake"><img src="cake.jpg" alt="cake photo"></a>
+            <a href="https://www.zomato.com/kanpur/delivery/dish-biryani"><img src="biryani.jpg" alt="biryani photo"></a>
+        
+        </div>
+        
+    </div>
+
+    <div class="carouselhead">
+        <h3>Top Brands-</h3>
+        </div>
+    <div class="firstorder">        
+        <div class="carouseldishes">
+            <a href="https://www.zomato.com/kanpur/delivery/dish-pizza"><img src="pizza.jpg" alt="pizza photo"></a>
+            <a href="https://www.zomato.com/kanpur/delivery/dish-burger"><img src="burger.jpg" alt="burger photo"></a>
+            <a href="https://www.zomato.com/kanpur/delivery/dish-cake"><img src="cake.jpg" alt="cake photo"></a>
+            <a href="https://www.zomato.com/kanpur/delivery/dish-biryani"><img src="biryani.jpg" alt="biryani photo"></a>
+        
+        </div>
+        
+    </div>
+    </section>
+    <section class="footer">
+        <div class="footer1">
+            <ul>
+                <li><a href="tel:+918766548910">Call Us:</a></li>
+                <li><a href="mailto:zangofood@gmail.com">Email</a></li>
+                <li><a href="home.html">Website</a></li>
+            </ul>
+        </div>    
+        <div class="footer2">
+            <footer>
+                &copy;Site is made for practise purpose
+            </footer>
+        </div>
+        </section>
+    
+</body>
+</html>

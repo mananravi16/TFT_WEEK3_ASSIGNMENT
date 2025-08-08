@@ -1,0 +1,232 @@
+body{
+    background-image:image-set("background.jpg");
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;
+    
+}
+
+
+.head{
+    background-color: red;
+    margin:0;
+    
+}
+.head h1{
+    margin:0;
+    padding:0;
+    text-align: center;
+}
+
+a:visited{
+    color:blue;
+}
+
+
+.navbar ul{
+    list-style-type: none; 
+    display: flex;   
+    gap: 20px;
+}
+
+.navbar{
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar li a{
+    font-weight: bold;
+    background-color: red;
+    border-radius: 5px;
+    padding: 2px;
+    
+}
+.navbar li a:hover{
+    color: yellow;
+}
+.headline{
+    width: 100%;
+    background-color: red;
+    margin:0;
+    padding: 0;
+}
+
+.headline h2{
+
+    padding:0;
+    margin:0;
+    text-align: center;
+
+}
+
+.content{
+    background-color: pink;
+    font-size: 1.5em;
+    padding:0px;
+    margin:0px;
+
+}
+
+
+.footer1 ul{
+    list-style-type: none;
+    display:flex;
+    gap:15px;
+    padding:2px;
+    margin-top: 0;
+    }
+
+.footer1{
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    width: 100%;
+    bottom:0;
+    background-color: pink;
+    margin-top: 3%;
+}
+
+.footer1 ul a{
+    font-weight: bold;
+    background-color: red;
+    border-radius: 5px;
+    padding: 2px;
+}
+
+.footer1 ul a:hover{
+    color:yellow;
+}
+
+.footer2{
+    text-align: center;
+    background-color: grey;
+    position: fixed;
+    width: 100%;
+    bottom:0;
+    
+}
+
+.side{
+    float: right;
+    box-shadow:inset .25px -15px 20px -15px green;
+    margin-left: 5px;
+    padding: 5px;
+    margin-bottom: 5px;
+    
+}
+
+.aside2{
+    padding:0;
+    margin: 0;
+    text-align: right;
+
+}
+
+.lform{
+    
+    text-align: center;
+    color: blue;
+    font-weight: bold;
+    display: block;
+    width: 100%;
+    background-color: rosybrown;
+    padding: 2px;
+    margin: 0;
+}
+
+
+#l_submit{
+    background-color: blue;
+    color: aliceblue;
+    
+}
+
+#l_submit:hover{
+    background-color:green
+}
+
+.signupform{
+    text-align: center;
+    color: blue;
+    font-weight: bold;
+    display: block;
+    width: 100%;
+    background-color: rosybrown;
+}
+
+.sform{
+    
+    color:blue;
+    font-weight: bold;
+    padding: 2px;
+    margin: 0;
+}
+
+#s_submit{
+    background-color: blue;
+    color: aliceblue;
+    
+}
+
+#s_submit:hover{
+    background-color:green
+}
+
+.about{
+    color:beige;
+    text-emphasis-color: red;
+    background-color:burlywood ;
+    font-size: large;
+    font-weight: bold;
+  
+    
+}
+
+
+.carouselhead{
+    background-color: aliceblue;
+    font-size: 2em;
+}
+.carouseldishes img{
+    
+    width: 150px;
+    height: 150px;
+    padding: 10px;
+}
+
+.firstorder{
+    display: flex;
+    justify-content: center;
+    background-color: pink;
+}
+
+.toporders{
+    margin-bottom: 13%;
+    margin-left: 20px;
+    background-image: url("burger.jpg");
+    background-clip: text;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    font-size: larger;
+    font-weight: bold;
+    
+}
+
+.toporders ul li a{
+    color:white;
+}
+
+.toporders ul li a:hover{
+    color: blue;
+    cursor: grab;
+    
+}
+
+.toporders ul li a:focus{
+    color:red
+    
+    
+}
+
